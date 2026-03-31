@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Archivos compilados
+*.class
+
+# Carpetas de build
+out/
+target/
+
+# Logs
+*.log
